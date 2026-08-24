@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Machine Learning generated/cache files
+data/cached_features/
+
+# Downloaded Fashion-MNIST dataset
+data/FashionMNIST/
+
+# PyTorch generated model - large file
+# Keep locally; do not upload to normal GitHub repository
+models/product_classifier.pt

@@ -1,0 +1,254 @@
+[
+  {
+    "chunk_id": "POL001_CH1",
+    "document_id": "POL001",
+    "title": "Apparel Return Window",
+    "text": "Apparel products can be returned within 7 days of delivery."
+  },
+  {
+    "chunk_id": "POL001_CH2",
+    "document_id": "POL001",
+    "title": "Apparel Return Window",
+    "text": "The product should be unused and in its original condition."
+  },
+  {
+    "chunk_id": "POL001_CH3",
+    "document_id": "POL001",
+    "title": "Apparel Return Window",
+    "text": "Tags, packaging and included accessories should be retained where applicable."
+  },
+  {
+    "chunk_id": "POL002_CH1",
+    "document_id": "POL002",
+    "title": "Footwear Return Window",
+    "text": "Footwear products can be returned within 7 days of delivery."
+  },
+  {
+    "chunk_id": "POL002_CH2",
+    "document_id": "POL002",
+    "title": "Footwear Return Window",
+    "text": "The footwear should be unused and returned in its original condition."
+  },
+  {
+    "chunk_id": "POL002_CH3",
+    "document_id": "POL002",
+    "title": "Footwear Return Window",
+    "text": "Original packaging should be retained where applicable."
+  },
+  {
+    "chunk_id": "POL003_CH1",
+    "document_id": "POL003",
+    "title": "Electronics Return Window",
+    "text": "Eligible electronics products may be returned within 7 days of delivery."
+  },
+  {
+    "chunk_id": "POL003_CH2",
+    "document_id": "POL003",
+    "title": "Electronics Return Window",
+    "text": "Some electronics may require troubleshooting before a return is approved."
+  },
+  {
+    "chunk_id": "POL003_CH3",
+    "document_id": "POL003",
+    "title": "Electronics Return Window",
+    "text": "The product and included accessories should be available for inspection."
+  },
+  {
+    "chunk_id": "POL004_CH1",
+    "document_id": "POL004",
+    "title": "Home Products Return Window",
+    "text": "Eligible home products can generally be returned within 7 days of delivery."
+  },
+  {
+    "chunk_id": "POL004_CH2",
+    "document_id": "POL004",
+    "title": "Home Products Return Window",
+    "text": "The product should be unused and in its original condition."
+  },
+  {
+    "chunk_id": "POL004_CH3",
+    "document_id": "POL004",
+    "title": "Home Products Return Window",
+    "text": "Certain large or installation-based products may have different eligibility conditions."
+  },
+  {
+    "chunk_id": "POL005_CH1",
+    "document_id": "POL005",
+    "title": "COD Refund Timeline",
+    "text": "For a successfully processed COD return, the refund is initiated after the returned product passes the required checks."
+  },
+  {
+    "chunk_id": "POL005_CH2",
+    "document_id": "POL005",
+    "title": "COD Refund Timeline",
+    "text": "The refund timeline depends on the selected refund method and banking partner."
+  },
+  {
+    "chunk_id": "POL005_CH3",
+    "document_id": "POL005",
+    "title": "COD Refund Timeline",
+    "text": "Customers should allow additional processing time after the refund is initiated."
+  },
+  {
+    "chunk_id": "POL006_CH1",
+    "document_id": "POL006",
+    "title": "Prepaid Refund Timeline",
+    "text": "For prepaid orders, an approved refund is generally sent back through the original payment method."
+  },
+  {
+    "chunk_id": "POL006_CH2",
+    "document_id": "POL006",
+    "title": "Prepaid Refund Timeline",
+    "text": "The exact credit time depends on the payment provider or bank."
+  },
+  {
+    "chunk_id": "POL006_CH3",
+    "document_id": "POL006",
+    "title": "Prepaid Refund Timeline",
+    "text": "Customers should check their payment account if the refund has been marked as completed."
+  },
+  {
+    "chunk_id": "POL007_CH1",
+    "document_id": "POL007",
+    "title": "Delivery SLA",
+    "text": "The estimated delivery date shown at checkout is the primary delivery estimate for an order."
+  },
+  {
+    "chunk_id": "POL007_CH2",
+    "document_id": "POL007",
+    "title": "Delivery SLA",
+    "text": "Delivery time can vary based on seller processing, destination and logistics conditions."
+  },
+  {
+    "chunk_id": "POL007_CH3",
+    "document_id": "POL007",
+    "title": "Delivery SLA",
+    "text": "Customers can track the latest shipment status from the order details."
+  },
+  {
+    "chunk_id": "POL008_CH1",
+    "document_id": "POL008",
+    "title": "Delayed Delivery",
+    "text": "If an order passes its estimated delivery date, the customer should first check the latest tracking status."
+  },
+  {
+    "chunk_id": "POL008_CH2",
+    "document_id": "POL008",
+    "title": "Delayed Delivery",
+    "text": "Logistics delays can occur because of weather, operational disruptions or destination constraints."
+  },
+  {
+    "chunk_id": "POL008_CH3",
+    "document_id": "POL008",
+    "title": "Delayed Delivery",
+    "text": "Support can review the shipment status when the order remains delayed."
+  },
+  {
+    "chunk_id": "POL009_CH1",
+    "document_id": "POL009",
+    "title": "Reverse Pickup Eligibility",
+    "text": "Reverse pickup is available for eligible return requests in supported locations."
+  },
+  {
+    "chunk_id": "POL009_CH2",
+    "document_id": "POL009",
+    "title": "Reverse Pickup Eligibility",
+    "text": "Pickup availability depends on the product, seller, destination and logistics coverage."
+  },
+  {
+    "chunk_id": "POL009_CH3",
+    "document_id": "POL009",
+    "title": "Reverse Pickup Eligibility",
+    "text": "The pickup option is shown during the return request process when available."
+  },
+  {
+    "chunk_id": "POL010_CH1",
+    "document_id": "POL010",
+    "title": "Return Condition Requirements",
+    "text": "Returned products should normally be unused and in acceptable original condition."
+  },
+  {
+    "chunk_id": "POL010_CH2",
+    "document_id": "POL010",
+    "title": "Return Condition Requirements",
+    "text": "Original packaging, accessories, manuals and tags should be retained where applicable."
+  },
+  {
+    "chunk_id": "POL010_CH3",
+    "document_id": "POL010",
+    "title": "Return Condition Requirements",
+    "text": "Products that do not satisfy applicable return conditions may require additional review."
+  },
+  {
+    "chunk_id": "POL011_CH1",
+    "document_id": "POL011",
+    "title": "Damaged Product",
+    "text": "Customers should report a product that arrives damaged through the order support or return workflow."
+  },
+  {
+    "chunk_id": "POL011_CH2",
+    "document_id": "POL011",
+    "title": "Damaged Product",
+    "text": "The request may require photographs or other information to support verification."
+  },
+  {
+    "chunk_id": "POL011_CH3",
+    "document_id": "POL011",
+    "title": "Damaged Product",
+    "text": "The resolution depends on the product category and the applicable return policy."
+  },
+  {
+    "chunk_id": "POL012_CH1",
+    "document_id": "POL012",
+    "title": "Wrong Product Received",
+    "text": "If the delivered product is different from the product ordered, the customer should raise a return or replacement request promptly."
+  },
+  {
+    "chunk_id": "POL012_CH2",
+    "document_id": "POL012",
+    "title": "Wrong Product Received",
+    "text": "The product and its packaging may need to be available for verification."
+  },
+  {
+    "chunk_id": "POL012_CH3",
+    "document_id": "POL012",
+    "title": "Wrong Product Received",
+    "text": "The available resolution depends on eligibility and inventory."
+  },
+  {
+    "chunk_id": "POL013_CH1",
+    "document_id": "POL013",
+    "title": "Replacement Eligibility",
+    "text": "Replacement is available only for products and orders that support replacement."
+  },
+  {
+    "chunk_id": "POL013_CH2",
+    "document_id": "POL013",
+    "title": "Replacement Eligibility",
+    "text": "Availability can depend on product condition, seller policy and replacement stock."
+  },
+  {
+    "chunk_id": "POL013_CH3",
+    "document_id": "POL013",
+    "title": "Replacement Eligibility",
+    "text": "If replacement is unavailable, an eligible return or refund option may be offered."
+  },
+  {
+    "chunk_id": "POL014_CH1",
+    "document_id": "POL014",
+    "title": "Order Tracking",
+    "text": "Customers can view the latest shipment status from the order details page."
+  },
+  {
+    "chunk_id": "POL014_CH2",
+    "document_id": "POL014",
+    "title": "Order Tracking",
+    "text": "Tracking information is updated as the shipment moves through the delivery network."
+  },
+  {
+    "chunk_id": "POL014_CH3",
+    "document_id": "POL014",
+    "title": "Order Tracking",
+    "text": "The displayed estimated delivery date may change when logistics conditions change."
+  }
+]
